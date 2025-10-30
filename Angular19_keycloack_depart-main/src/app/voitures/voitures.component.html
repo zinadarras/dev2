@@ -1,0 +1,26 @@
+<div class="container">
+    <div class="card shadow mb-4">
+        <div class="card-body">
+               <table class="table table-striped">
+                 <thead>
+                    <tr>
+                        <th>Liste de voitures</th>
+                    </tr>
+                </thead>
+          <tr> <th>Id</th><th>Nom</th> <th>Prix</th>  <th>Date Création</th> </tr>
+               
+                @for (voiture of voitures; track voiture)
+                {
+                <tbody>
+                     <tr >
+                            <td>{{voiture.idVoiture}}</td>
+                            <td>{{voiture.couleur}}</td>
+                            <td>{{voiture.prixVoiture}}</td>
+                            <td>{{voiture.immDate| date:'dd/MM/yyyy'}}</td>
+                          </tr>                                    
+                </tbody>
+                }
+            </table>
+        </div>
+    </div>
+</div>
